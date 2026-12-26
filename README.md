@@ -8,7 +8,7 @@ Chrome Manifest V3 extension for Boat24, YachtWorld, Scanboat, Blocket and DBA l
 |---------|------|
 | Sideload ZIP | https://fairhelm.com/downloads/fairhelm-yacht-inspector.zip |
 | GitHub Release | https://github.com/nareyko/yacht-inspector/releases/tag/v1.0.0 |
-| Chrome Web Store | *owner submit* - see `store-assets/OWNER-CWS-CHECKLIST.md` |
+| Chrome Web Store | Not published yet |
 
 ### Load unpacked in Chrome
 
@@ -19,7 +19,7 @@ Chrome Manifest V3 extension for Boat24, YachtWorld, Scanboat, Blocket and DBA l
 
 There is no build step. The code is plain ESM JavaScript, and the content script loads its libraries through `chrome.runtime.getURL`.
 
-## Privacy: Zero Tracking
+## Privacy
 
 - No analytics SDK, no telemetry, no advertising IDs.
 - The listing is read inside the page and stays there.
